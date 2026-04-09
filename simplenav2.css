@@ -3,7 +3,7 @@
   --primary: rgb(33, 58, 27);
   --primary-2: rgb(30, 104, 50);
   --secondary: rgb(183, 205, 40);
-  --tertiary: hsl(52, 100%, 65%);
+  --tertiary: hsl(52, 88%, 55%);
   --white: #ffffff;
 }
 
@@ -92,10 +92,15 @@ span {
 }
 
 .nav-links a {
-  color: var(--primary-2);
+  color: var(--primary);
   font-weight: 500;
   transition: color 0.3s ease;
 }
+
+.nav-links a:hover {
+  color: var(--tertiary);
+  text-decoration: underline;
+} 
 
 .register-login {
   align-items: center;
@@ -107,4 +112,29 @@ span {
   color: var(--primary-2);
   font-weight: 500;
   transition: color 0.3s ease;
+}
+
+.register-login a:hover{
+  color: var(--tertiary);
+  text-decoration: underline;
+}
+
+
+
+
+/* BUTTON STYLES */
+
+.btn {
+  padding: 1rem 2rem;
+  color: var(--primary);
+  border: solid 2px var(--primary);
+  border-radius: 5px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: border 0.3s ease;
+}
+
+.btn:hover {
+  color: var(--tertiary);
+  border: solid 2px var(--tertiary);
 }
